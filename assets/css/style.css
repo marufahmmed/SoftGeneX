@@ -1,0 +1,259 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.brandname {
+  color: #d7794a;
+  padding: 20px;
+}
+header {
+  background: url("../image/hero.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 500px;
+}
+.mainnav {
+  background-color: grey;
+  opacity: 0.4;
+}
+.mainnav ul li {
+  display: inline-block;
+}
+.mainnav ul {
+  list-style: none;
+}
+.mainnav ul li a {
+  padding: 20px;
+  display: block;
+  color: white;
+  text-decoration: none;
+}
+.mainnav ul li a:hover {
+  background-color: #d7794a;
+  color: black;
+}
+.brandtitle {
+  position: absolute;
+  bottom: 15%;
+  right: 5%;
+  color: white;
+  text-transform: uppercase;
+  background-color: #000;
+  padding: 20px;
+  opacity: 0.8;
+}
+.brandtitle h2 span {
+  display: block;
+  color: #d7794a;
+  padding: 5px;
+  font-size: 20px;
+}
+.team {
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 30px;
+  position: relative;
+  color: #d7794a;
+}
+.team::before {
+  content: "";
+  background: #d7794a;
+  position: absolute;
+  width: 260px;
+  height: 1px;
+  left: 500px;
+  bottom: -25%;
+}
+.team-text {
+  text-align: center;
+  margin: 50px 100px 50px 300px;
+  padding-bottom: 50px;
+  display: block;
+}
+.team-member {
+  padding: 0 5%;
+  text-align: center;
+}
+.profile {
+  width: 30%;
+  display: inline-block;
+  margin: 10px 10px;
+}
+.profile img {
+  height: 260px;
+  width: 180px;
+}
+.rattings {
+  width: 20%;
+  display: inline-block;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+.rate {
+  background-color: rgb(58, 64, 88);
+  margin-top: 100px;
+}
+.working {
+  width: 100%;
+}
+.contacts {
+  background-color: #2a3e47;
+  margin-top: -4px;
+}
+input {
+  border: none;
+  border-bottom: 1px solid gray;
+  padding: 5px 10px;
+  margin-bottom: 15px;
+  width: 200px;
+  font-size: 20px;
+  background: none;
+}
+.form {
+  text-align: center;
+}
+input:focus {
+  outline: none;
+}
+input::placeholder {
+  font-style: italic;
+  font-size: 15px;
+}
+select {
+  border: none;
+  border-bottom: 1px solid gray;
+  background: none;
+  width: 200px;
+  padding: 5px 10px;
+  margin-bottom: 15px;
+  font-style: italic;
+  opacity: 50%;
+}
+.submit {
+  border: 1px solid #f16119;
+  background-color: #89553b;
+  margin-top: 30px;
+  margin-left: 400px;
+  color: white;
+}
+.con-text {
+  text-align: center;
+  padding: 20px;
+}
+.con-text h1 {
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 10px;
+}
+.con-text p {
+  color: gray;
+  width: 30%;
+  display: inline-block;
+}
+.form-con {
+  display: flex;
+  display: inline-block;
+  width: 35%;
+}
+.form-cont {
+  display: inline-block;
+  float: left;
+  width: 100%;
+}
+#email {
+  width: 500px;
+}
+#message {
+  width: 500px;
+}
+.last-sec {
+  background: url("../image/bglast.jpg");
+  min-height: 500px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.last-secimg img {
+  width: 500px;
+  height: 300px;
+  float: left;
+  padding: 30px;
+  margin-left: 50px;
+  margin-top: 50px;
+}
+.radius-img img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  margin-right: 20px;
+  padding: 20px;
+}
+.aboutus {
+  border: 1px solid black;
+  float: right;
+  width: 500px;
+  margin-right: 50px;
+  margin-top: 100px;
+  box-shadow: 0 0 5px black;
+  background-color: white;
+}
+.aboutus h1,
+p {
+  text-align: center;
+  width: 80%;
+}
+.aimgtext h3 {
+  display: inline-block;
+  border: 1px solid black;
+  margin: 0 20px 5px 5px;
+  padding: 3pxs;
+  text-transform: uppercase;
+}
+.gallery-text {
+  text-align: center;
+
+  padding: 50px;
+}
+.gallery-text h1 {
+  color: #f16119;
+}
+.gallery-text p {
+  margin: 50px 0 0 100px;
+}
+.gallery-pic img {
+  height: 500px;
+  width: 20%;
+  padding: 0 !important;
+  margin: 0 !important;
+  transition: 0.5s;
+}
+.gallery-pic img:hover {
+  transform: scale(1.1);
+}
+.information {
+  background-color: #1b2c33;
+  padding-bottom: 20px;
+  margin-top: 50px;
+}
+.info {
+  display: inline-block;
+  width: 18%;
+  padding: 20px 0 20px 5px;
+  text-align: center;
+  color: white;
+}
+.info h3 {
+  text-transform: uppercase;
+}
+.info p {
+  margin-left: 20px;
+  padding: 5px;
+}
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
